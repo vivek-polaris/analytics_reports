@@ -1,0 +1,26 @@
+{
+  "timezone": "Asia/Kolkata",
+
+  "projects": {
+    "gomati": {
+      "connection_name": "MVVNL-Gomati-MDMS-ValidationRules",
+      "target_db": "gomati_reports",
+      "output_path": "s3://polaris-analytics-helper/vivek/tamper_alerts_report/"
+    },
+    "saryu": {
+      "connection_name": "MVVNL-Saryu-MDMS-ValidationRules",
+      "target_db": "saryu_reports",
+      "output_path": "s3://polaris-analytics-helper/vivek/tamper_alerts_report/"
+    },
+    "sanghai": {
+      "connection_name": "Sanghai-MDMS-ValidationRules",
+      "target_db": "manipur_reports",
+      "output_path": "s3://polaris-analytics-helper/vivek/tamper_alerts_report/"
+    },
+    "ladakh": {
+      "connection_name": "LPDD-MDMS-Validation_Rules",
+      "target_db": "lpdd_reports",
+      "output_path": "s3://polaris-analytics-helper/vivek/tamper_alerts_report/"
+    }
+  }
+}
